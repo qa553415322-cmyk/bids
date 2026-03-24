@@ -1,0 +1,5 @@
+{
+  "Name": "Custom atlases for QSIRecon",
+  "BIDSVersion": "1.8.0",
+  "DatasetType": "atlas"
+}

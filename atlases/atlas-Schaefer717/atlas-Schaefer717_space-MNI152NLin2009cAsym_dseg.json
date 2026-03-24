@@ -1,0 +1,6 @@
+{
+  "AtlasName": "Schaefer717",
+  "SpatialReference": "MNI152NLin2009cAsym",
+  "Type": "dseg",
+  "Description": "Custom atlas prepared for QSIRecon"
+}
